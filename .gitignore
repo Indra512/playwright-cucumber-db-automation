@@ -1,3 +1,8 @@
 node_modules
 .env
 dist
+logs/
+allure-results/
+allure-report/
+.idea/
+.vscode/
