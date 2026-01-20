@@ -1,0 +1,34 @@
+{
+  "name": "playwright-cucumber-db-automation",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Indra512/playwright-cucumber-db-automation.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Indra512/playwright-cucumber-db-automation/issues"
+  },
+  "homepage": "https://github.com/Indra512/playwright-cucumber-db-automation#readme",
+  "description": "",
+  "dependencies": {
+    "@cucumber/cucumber": "^12.5.0",
+    "@sap/hana-client": "^2.27.19",
+    "dotenv": "^17.2.3"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.57.0",
+    "@types/node": "^25.0.9",
+    "allure-cucumberjs": "^3.4.5",
+    "ts-node": "^10.9.2",
+    "tsconfig-paths": "^4.2.0",
+    "typescript": "^5.9.3",
+    "winston": "^3.19.0"
+  }
+}
